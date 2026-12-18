@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Future Career</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>body{margin:0;background:#f0f6ff;color:#173759;font-family:Arial,sans-serif;text-align:center}header{padding:20px}h1{margin:0;font-size:26px}p{margin:8px}model-viewer{width:100%;height:65vh;background:white}button{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:#1768c4;color:white;border:0;border-radius:10px;padding:14px 24px;font-size:16px}#status{padding:12px}</style>
+</head>
+<body><header><h1>My Future Career</h1><p>AR Designer Toy Collection</p></header>
+<model-viewer id="viewer" src="model.glb" alt="Career collectible figure" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" shadow-intensity="1"><button slot="ar-button">View in AR</button></model-viewer>
+<p>Drag to rotate · Pinch to zoom</p><p id="status" role="status">Loading model…</p>
+<script>const viewer=document.getElementById('viewer');const status=document.getElementById('status');viewer.addEventListener('load',()=>{status.textContent=viewer.canActivateAR?'Ready. Tap View in AR on a compatible device.':'Model ready. AR may require a compatible mobile device.'});viewer.addEventListener('error',()=>{status.textContent='Could not load model.glb. Check the filename and hosting.'});</script></body></html>
